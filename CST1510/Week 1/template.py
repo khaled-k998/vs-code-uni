@@ -1,0 +1,10 @@
+dataset_name = input("Dataset name: ")
+rows_loaded = float(input("Rows loaded: "))
+rows_expected = float(input("Rows expected: "))
+
+print("=" * 34)
+print("RECORD CHECK -", dataset_name)
+print("=" * 34)
+print("Loaded:", rows_loaded)
+print("Expected:", rows_expected)
+print("=" * 34)

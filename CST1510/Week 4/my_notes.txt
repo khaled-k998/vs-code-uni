@@ -1,3 +1,0 @@
-Lists store values.
-Dictionaries use keys.
-Files keep data.
